@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "MNIST Neural Network From Scratch"
+authors:
+  - family-names: Shukla
+    given-names: Tanmay
+year: 2026
+license: MIT
+message: "If you use this project, please cite it."
